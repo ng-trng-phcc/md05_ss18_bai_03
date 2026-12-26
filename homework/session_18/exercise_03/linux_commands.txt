@@ -1,0 +1,18 @@
+Các lệnh thực tế chính theo thứ tự:
+git -C /home/white_ember/DevOps-Lab/md05_ss18_bai_02 status --short --branch
+git -C /home/white_ember/DevOps-Lab/md05_ss18_bai_02 log -1 --format='%H %s'
+java -version
+mvn --version
+python3 --version
+free -h
+df -h /home
+git -C /home/white_ember/DevOps-Lab/md05_ss18_bai_02 archive d94712297cffb3a08cb63447510378340a1f553f pom.xml .gitignore src
+mvn -Dmaven.repo.local=/tmp/ss18-maven-repository clean package
+scripts/verify-discord-appender.sh
+python3 scripts/verify-webhook-payload.py docs/evidence/mock-webhook-received-payload.json
+Xvfb :93 -screen 0 1600x1000x24 -nolisten tcp
+# Kitty thật hiển thị code và bằng chứng local; chụp từ display biệt lập.
+sha256sum homework/session_18/exercise_03/*.png > docs/evidence/screenshot-sha256.txt
+./scripts/run-discord-demo.sh
+# Người dùng nhập webhook ẩn trong terminal riêng; kết quả HTTP 204.
+# Các bước Git và Release thực hiện sau khi hoàn tất kiểm tra ảnh.

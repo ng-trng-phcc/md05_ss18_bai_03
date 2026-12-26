@@ -1,0 +1,11 @@
+{
+  "observedLowerLevelLogs": true,
+  "requestCounts": {
+    "TRACE": 0,
+    "DEBUG": 0,
+    "INFO": 0,
+    "WARN": 0,
+    "ERROR": 1
+  },
+  "responseStatus": 204
+}

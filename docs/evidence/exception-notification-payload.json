@@ -1,0 +1,34 @@
+{
+  "embeds": [
+    {
+      "title": "ERROR — order-service",
+      "fields": [
+        {
+          "name": "Environment",
+          "value": "production (educational fixture)",
+          "inline": true
+        },
+        {
+          "name": "Level",
+          "value": "ERROR",
+          "inline": true
+        },
+        {
+          "value": "com.example.loggingdemo.controller.NotificationTestController",
+          "name": "Logger"
+        },
+        {
+          "value": "086279f3-6c5f-4dbd-91da-39dfdd2d2f55",
+          "name": "Request ID"
+        }
+      ],
+      "timestamp": "2026-12-26T19:20:38.067Z",
+      "color": 16711680,
+      "description": "Lỗi DB"
+    }
+  ],
+  "allowed_mentions": {
+    "parse": []
+  },
+  "username": "StoreX Error Monitor"
+}

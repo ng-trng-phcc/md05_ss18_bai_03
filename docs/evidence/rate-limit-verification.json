@@ -1,0 +1,9 @@
+{
+  "http429": {
+    "receiverStatus": 429,
+    "requests": 1,
+    "applicationOperational": true,
+    "diagnostic": "HTTP 429"
+  },
+  "retryPolicy": "no automatic retry"
+}

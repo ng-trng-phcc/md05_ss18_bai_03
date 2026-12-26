@@ -1,0 +1,25 @@
+{
+  "http500": {
+    "receiverStatus": 500,
+    "requests": 1,
+    "applicationOperational": true,
+    "diagnostic": "HTTP 500"
+  },
+  "http400": {
+    "receiverStatus": 400,
+    "requests": 1,
+    "applicationOperational": true,
+    "diagnostic": "HTTP 400"
+  },
+  "disabled": {
+    "status": 200,
+    "mockRequestsBefore": 0,
+    "mockRequestsAfter": 0,
+    "consoleError": true,
+    "jsonError": true
+  },
+  "connectionFailure": {
+    "observed": "transport or serialization",
+    "applicationOperational": true
+  }
+}

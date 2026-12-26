@@ -1,0 +1,5 @@
+{
+  "http500Requests": 1,
+  "http429Requests": 1,
+  "additionalRequestsObserved": 0
+}

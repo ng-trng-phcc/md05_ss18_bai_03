@@ -1,0 +1,7 @@
+{
+  "configuredTimeoutMs": 200,
+  "mockDelayMs": 1500,
+  "applicationResponseMs": 7.5,
+  "diagnostic": "timeout",
+  "mockRequests": 1
+}

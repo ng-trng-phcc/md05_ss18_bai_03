@@ -1,0 +1,10 @@
+Disabled configuration: PASS
+TRACE/DEBUG/INFO/WARN suppression: PASS (observed locally)
+ERROR mock delivery: PASS (one HTTP 204)
+JSON red embed, Unicode, escaping, MDC, exception: PASS
+HTTP 400, 500, 429 and connection failure isolation: PASS
+Timeout and asynchronous response: PASS
+No recursive retry observed: PASS
+Bounded appender shutdown: PASS
+Synthetic webhook secret absent from console logs: PASS
+Real Discord delivery: PASS (HTTP 204; red embed visually confirmed in user-provided screenshot)

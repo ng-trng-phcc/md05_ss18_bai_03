@@ -1,0 +1,139 @@
+02:20:33,804 |-INFO in ch.qos.logback.classic.model.processor.ConfigurationModelHandlerFull - Scan attribute not set or set to unrecognized value.
+02:20:33,807 |-INFO in ch.qos.logback.core.model.processor.StatusListenerModelHandler - Added status listener of type [ch.qos.logback.core.status.OnConsoleStatusListener]
+02:20:33,840 |-INFO in ch.qos.logback.core.model.processor.ModelInterpretationContext@c055c54 - value "/tmp/ss18-ex03-5t6jqro7/success/app.log" substituted for "${LOG_DIR}/app.log"
+02:20:33,841 |-INFO in ch.qos.logback.core.model.processor.ModelInterpretationContext@c055c54 - value "/tmp/ss18-ex03-5t6jqro7/success/app-%d{yyyy-MM-dd}.%i.log" substituted for "${LOG_DIR}/app-%d{yyyy-MM-dd}.%i.log"
+02:20:33,846 |-INFO in ch.qos.logback.core.model.processor.AppenderModelHandler - Processing appender named [DISCORD]
+02:20:33,848 |-INFO in ch.qos.logback.core.model.processor.AppenderModelHandler - About to instantiate appender of type [com.example.loggingdemo.logging.DiscordAppender]
+02:20:34,147 |-INFO in ch.qos.logback.core.model.processor.ModelInterpretationContext@c055c54 - value "true" substituted for "${DISCORD_ALERTS_ENABLED:-false}"
+02:20:34,151 |-INFO in ch.qos.logback.core.model.processor.ModelInterpretationContext@c055c54 - value "true" substituted for "${DISCORD_WEBHOOK_TEST_MODE:-false}"
+02:20:34,151 |-INFO in ch.qos.logback.core.model.processor.ModelInterpretationContext@c055c54 - value "false" substituted for "${DISCORD_DEMO_LOGGER_ONLY:-false}"
+02:20:34,151 |-INFO in ch.qos.logback.core.model.processor.ModelInterpretationContext@c055c54 - value "500" substituted for "${DISCORD_WEBHOOK_CONNECT_TIMEOUT_MS:-3000}"
+02:20:34,151 |-INFO in ch.qos.logback.core.model.processor.ModelInterpretationContext@c055c54 - value "1200" substituted for "${DISCORD_WEBHOOK_REQUEST_TIMEOUT_MS:-5000}"
+02:20:34,346 |-INFO in com.example.loggingdemo.logging.DiscordAppender[DISCORD] - Discord notifications enabled
+02:20:34,347 |-INFO in ch.qos.logback.core.model.processor.AppenderModelHandler - Processing appender named [CONSOLE]
+02:20:34,348 |-INFO in ch.qos.logback.core.model.processor.AppenderModelHandler - About to instantiate appender of type [ch.qos.logback.core.ConsoleAppender]
+02:20:34,350 |-INFO in ch.qos.logback.core.model.processor.ImplicitModelHandler - Assuming default type [ch.qos.logback.classic.encoder.PatternLayoutEncoder] for [encoder] property
+02:20:34,408 |-INFO in ch.qos.logback.core.ConsoleAppender[CONSOLE] - NOTE: Writing to the console can be slow. Try to avoid logging to the 
+02:20:34,408 |-INFO in ch.qos.logback.core.ConsoleAppender[CONSOLE] - console in production environments, especially in high volume systems.
+02:20:34,408 |-INFO in ch.qos.logback.core.ConsoleAppender[CONSOLE] - See also https://logback.qos.ch/codes.html#slowConsole
+02:20:34,409 |-INFO in ch.qos.logback.core.model.processor.AppenderModelHandler - Processing appender named [FILE]
+02:20:34,409 |-INFO in ch.qos.logback.core.model.processor.AppenderModelHandler - About to instantiate appender of type [ch.qos.logback.core.rolling.RollingFileAppender]
+02:20:34,412 |-INFO in ch.qos.logback.core.model.processor.ModelInterpretationContext@c055c54 - value "/tmp/ss18-ex03-5t6jqro7/success/app.log" substituted for "${LOG_DIR}/app.log"
+02:20:34,420 |-INFO in ch.qos.logback.core.model.processor.ModelInterpretationContext@c055c54 - value "/tmp/ss18-ex03-5t6jqro7/success/app-%d{yyyy-MM-dd}.%i.log" substituted for "${LOG_DIR}/app-%d{yyyy-MM-dd}.%i.log"
+02:20:34,425 |-INFO in c.q.l.core.rolling.SizeAndTimeBasedRollingPolicy@554634433 - Archive files will be limited to [10 MB] each.
+02:20:34,426 |-INFO in c.q.l.core.rolling.SizeAndTimeBasedRollingPolicy@554634433 - No compression will be used
+02:20:34,433 |-INFO in c.q.l.core.rolling.SizeAndTimeBasedRollingPolicy@554634433 - Will use the pattern /tmp/ss18-ex03-5t6jqro7/success/app-%d{yyyy-MM-dd}.%i.log for the active file
+02:20:34,440 |-INFO in ch.qos.logback.core.rolling.SizeAndTimeBasedFileNamingAndTriggeringPolicy@13e9f2e2 - The date pattern is 'yyyy-MM-dd' from file name pattern '/tmp/ss18-ex03-5t6jqro7/success/app-%d{yyyy-MM-dd}.%i.log'.
+02:20:34,440 |-INFO in ch.qos.logback.core.rolling.SizeAndTimeBasedFileNamingAndTriggeringPolicy@13e9f2e2 - Roll-over at midnight.
+02:20:34,441 |-INFO in ch.qos.logback.core.rolling.SizeAndTimeBasedFileNamingAndTriggeringPolicy@13e9f2e2 - Setting initial period to 2026-12-26T19:20:34.441Z
+02:20:34,564 |-INFO in ch.qos.logback.core.rolling.RollingFileAppender[FILE] - Active log file name: /tmp/ss18-ex03-5t6jqro7/success/app.log
+02:20:34,566 |-INFO in ch.qos.logback.core.rolling.RollingFileAppender[FILE] - File property is set to [/tmp/ss18-ex03-5t6jqro7/success/app.log]
+02:20:34,570 |-INFO in ch.qos.logback.classic.model.processor.RootLoggerModelHandler - Setting level of ROOT logger to INFO
+02:20:34,571 |-INFO in ch.qos.logback.classic.jul.LevelChangePropagator@30135202 - Propagating INFO level on Logger[ROOT] onto the JUL framework
+02:20:34,572 |-INFO in ch.qos.logback.core.model.processor.AppenderRefModelHandler - Attaching appender named [CONSOLE] to Logger[ROOT]
+02:20:34,572 |-INFO in ch.qos.logback.core.model.processor.AppenderRefModelHandler - Attaching appender named [FILE] to Logger[ROOT]
+02:20:34,572 |-INFO in ch.qos.logback.core.model.processor.AppenderRefModelHandler - Attaching appender named [DISCORD] to Logger[ROOT]
+02:20:34,572 |-INFO in ch.qos.logback.core.model.processor.DefaultProcessor@78411116 - End of configuration.
+02:20:34,572 |-INFO in org.springframework.boot.logging.logback.SpringBootJoranConfigurator@aced190 - Registering current configuration as safe fallback point
+02:20:34,584 |-INFO in ch.qos.logback.classic.jul.LevelChangePropagator@30135202 - Propagating TRACE level on Logger[com.example.loggingdemo.controller.NotificationTestController] onto the JUL framework
+02:20:34,585 |-INFO in ch.qos.logback.classic.jul.LevelChangePropagator@30135202 - Propagating INFO level on Logger[com.example] onto the JUL framework
+02:20:34,585 |-INFO in ch.qos.logback.classic.jul.LevelChangePropagator@30135202 - Propagating INFO level on Logger[com.storex.payment] onto the JUL framework
+[] 2026-12-27 02:20:34.695 [main] INFO  c.e.l.LoggingDemoApplication - Starting LoggingDemoApplication v1.0.0 using Java 21.0.13.1 with PID 246622 (/home/white_ember/Documents/Codex/2026-12-26/new-chat/work/ss18-ex03/target/logging-profile-demo.jar started by white_ember in /home/white_ember/Documents/Codex/2026-12-26/new-chat/work/ss18-ex03)
+[] 2026-12-27 02:20:34.712 [main] INFO  c.e.l.LoggingDemoApplication - The following 1 profile is active: "prod"
+[] 2026-12-27 02:20:36.390 [main] INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat initialized with port 56015 (http)
+[] 2026-12-27 02:20:36.405 [main] INFO  o.a.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-127.0.0.1-56015"]
+[] 2026-12-27 02:20:36.407 [main] INFO  o.a.catalina.core.StandardService - Starting service [Tomcat]
+[] 2026-12-27 02:20:36.407 [main] INFO  o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.55]
+[] 2026-12-27 02:20:36.437 [main] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+[] 2026-12-27 02:20:36.437 [main] INFO  o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 1681 ms
+[] 2026-12-27 02:20:37.070 [main] INFO  o.a.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-127.0.0.1-56015"]
+[] 2026-12-27 02:20:37.086 [main] INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat started on port 56015 (http) with context path '/'
+[] 2026-12-27 02:20:37.300 [main] INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat initialized with port 48431 (http)
+[] 2026-12-27 02:20:37.301 [main] INFO  o.a.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-127.0.0.1-48431"]
+[] 2026-12-27 02:20:37.302 [main] INFO  o.a.catalina.core.StandardService - Starting service [Tomcat]
+[] 2026-12-27 02:20:37.303 [main] INFO  o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.55]
+[] 2026-12-27 02:20:37.306 [main] INFO  o.a.c.c.C.[Tomcat-1].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+[] 2026-12-27 02:20:37.306 [main] INFO  o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 215 ms
+[] 2026-12-27 02:20:37.329 [main] INFO  o.s.b.a.e.web.EndpointLinksResolver - Exposing 3 endpoints beneath base path '/actuator'
+[] 2026-12-27 02:20:37.381 [main] INFO  o.a.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-127.0.0.1-48431"]
+[] 2026-12-27 02:20:37.383 [main] INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat started on port 48431 (http) with context path '/'
+[] 2026-12-27 02:20:37.403 [main] INFO  c.e.l.LoggingDemoApplication - Started LoggingDemoApplication in 4.664 seconds (process running for 5.239)
+[] 2026-12-27 02:20:37.446 [http-nio-127.0.0.1-48431-exec-1] INFO  o.a.c.c.C.[Tomcat-1].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServletRegistration'
+[] 2026-12-27 02:20:37.447 [http-nio-127.0.0.1-48431-exec-1] INFO  o.s.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServletRegistration'
+[] 2026-12-27 02:20:37.447 [http-nio-127.0.0.1-48431-exec-1] INFO  o.s.web.servlet.DispatcherServlet - Completed initialization in 0 ms
+[] 2026-12-27 02:20:37.540 [http-nio-127.0.0.1-56015-exec-1] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+[] 2026-12-27 02:20:37.540 [http-nio-127.0.0.1-56015-exec-1] INFO  o.s.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+[] 2026-12-27 02:20:37.541 [http-nio-127.0.0.1-56015-exec-1] INFO  o.s.web.servlet.DispatcherServlet - Completed initialization in 0 ms
+[24a89da5-6ee6-414a-b1aa-9bbf0ed57a62] 2026-12-27 02:20:37.573 [http-nio-127.0.0.1-56015-exec-2] TRACE c.e.l.c.NotificationTestController - NOTIFY_TRACE_PROBE
+[24a89da5-6ee6-414a-b1aa-9bbf0ed57a62] 2026-12-27 02:20:37.574 [http-nio-127.0.0.1-56015-exec-2] DEBUG c.e.l.c.NotificationTestController - NOTIFY_DEBUG_PROBE
+[24a89da5-6ee6-414a-b1aa-9bbf0ed57a62] 2026-12-27 02:20:37.574 [http-nio-127.0.0.1-56015-exec-2] INFO  c.e.l.c.NotificationTestController - NOTIFY_INFO_PROBE
+[24a89da5-6ee6-414a-b1aa-9bbf0ed57a62] 2026-12-27 02:20:37.574 [http-nio-127.0.0.1-56015-exec-2] WARN  c.e.l.c.NotificationTestController - NOTIFY_WARN_PROBE
+[e9fbf7a8-1f52-4e9f-a70a-297f0cd2ef94] 2026-12-27 02:20:37.980 [http-nio-127.0.0.1-56015-exec-3] ERROR c.e.l.c.NotificationTestController - Lỗi DB
+02:20:38,055 |-INFO in com.example.loggingdemo.logging.DiscordAppender[DISCORD] - Discord delivery accepted: HTTP 204
+[086279f3-6c5f-4dbd-91da-39dfdd2d2f55] 2026-12-27 02:20:38.067 [http-nio-127.0.0.1-56015-exec-4] ERROR c.e.l.c.NotificationTestController - Lỗi DB
+java.lang.IllegalStateException: Controlled database failure for webhook testing
+	at com.example.loggingdemo.controller.NotificationTestController.exception(NotificationTestController.java:24)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.springframework.web.method.support.InvocableHandlerMethod.doInvoke(InvocableHandlerMethod.java:258)
+	at org.springframework.web.method.support.InvocableHandlerMethod.invokeForRequest(InvocableHandlerMethod.java:191)
+	at org.springframework.web.servlet.mvc.method.annotation.ServletInvocableHandlerMethod.invokeAndHandle(ServletInvocableHandlerMethod.java:118)
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.invokeHandlerMethod(RequestMappingHandlerAdapter.java:991)
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.handleInternal(RequestMappingHandlerAdapter.java:896)
+	at org.springframework.web.servlet.mvc.method.AbstractHandlerMethodAdapter.handle(AbstractHandlerMethodAdapter.java:87)
+	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:1089)
+	at org.springframework.web.servlet.DispatcherServlet.doService(DispatcherServlet.java:979)
+	at org.springframework.web.servlet.FrameworkServlet.processRequest(FrameworkServlet.java:1014)
+	at org.springframework.web.servlet.FrameworkServlet.doPost(FrameworkServlet.java:914)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:590)
+	at org.springframework.web.servlet.FrameworkServlet.service(FrameworkServlet.java:885)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:658)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:193)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:138)
+	at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:51)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:162)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:138)
+	at org.springframework.web.filter.RequestContextFilter.doFilterInternal(RequestContextFilter.java:100)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:162)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:138)
+	at org.springframework.web.filter.FormContentFilter.doFilterInternal(FormContentFilter.java:93)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:162)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:138)
+	at org.springframework.web.filter.ServerHttpObservationFilter.doFilterInternal(ServerHttpObservationFilter.java:110)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:162)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:138)
+	at org.springframework.web.filter.CharacterEncodingFilter.doFilterInternal(CharacterEncodingFilter.java:201)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:162)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:138)
+	at com.example.loggingdemo.filter.RequestIdFilter.doFilterInternal(RequestIdFilter.java:26)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:162)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:138)
+	at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:165)
+	at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:88)
+	at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:492)
+	at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:113)
+	at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:83)
+	at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:72)
+	at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:342)
+	at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:399)
+	at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63)
+	at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:1272)
+	at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1797)
+	at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:973)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:491)
+	at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:63)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+02:20:38,072 |-INFO in com.example.loggingdemo.logging.DiscordAppender[DISCORD] - Discord delivery accepted: HTTP 204
+[69f032ad-20ce-4334-b081-ef22188a30a9] 2026-12-27 02:20:38.123 [http-nio-127.0.0.1-56015-exec-5] ERROR c.e.l.c.NotificationTestController - Lỗi DB: "kiểm tra" \ đường dẫn
+ dòng mới	 tab
+02:20:38,126 |-INFO in com.example.loggingdemo.logging.DiscordAppender[DISCORD] - Discord delivery accepted: HTTP 204
+[] 2026-12-27 02:20:38.179 [SpringApplicationShutdownHook] INFO  o.s.b.w.e.tomcat.GracefulShutdown - Commencing graceful shutdown. Waiting for active requests to complete
+[] 2026-12-27 02:20:38.181 [tomcat-shutdown] INFO  o.s.b.w.e.tomcat.GracefulShutdown - Graceful shutdown complete
+[] 2026-12-27 02:20:38.182 [SpringApplicationShutdownHook] INFO  o.s.b.w.e.tomcat.GracefulShutdown - Commencing graceful shutdown. Waiting for active requests to complete
+[] 2026-12-27 02:20:38.182 [tomcat-shutdown] INFO  o.s.b.w.e.tomcat.GracefulShutdown - Graceful shutdown complete

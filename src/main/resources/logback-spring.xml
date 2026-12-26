@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<configuration>
+    <statusListener class="ch.qos.logback.core.status.OnConsoleStatusListener"/>
+    <appender name="DISCORD" class="com.example.loggingdemo.logging.DiscordAppender">
+        <enabled>${DISCORD_ALERTS_ENABLED:-false}</enabled>
+        <testMode>${DISCORD_WEBHOOK_TEST_MODE:-false}</testMode>
+        <demoLoggerOnly>${DISCORD_DEMO_LOGGER_ONLY:-false}</demoLoggerOnly>
+        <connectTimeoutMs>${DISCORD_WEBHOOK_CONNECT_TIMEOUT_MS:-3000}</connectTimeoutMs>
+        <requestTimeoutMs>${DISCORD_WEBHOOK_REQUEST_TIMEOUT_MS:-5000}</requestTimeoutMs>
+        <filter class="ch.qos.logback.classic.filter.ThresholdFilter"><level>ERROR</level></filter>
+    </appender>
+    <springProperty scope="context" name="LOG_DIR" source="demo.rotation.log-dir" defaultValue="logs"/>
+    <appender name="CONSOLE" class="ch.qos.logback.core.ConsoleAppender">
+        <encoder>
+            <charset>UTF-8</charset>
+            <pattern>[%X{requestId}] %d{yyyy-MM-dd HH:mm:ss.SSS} [%thread] %-5level %logger{36} - %msg%n</pattern>
+        </encoder>
+    </appender>
+    <appender name="FILE" class="ch.qos.logback.core.rolling.RollingFileAppender">
+        <file>${LOG_DIR}/app.log</file>
+        <append>true</append>
+        <rollingPolicy class="ch.qos.logback.core.rolling.SizeAndTimeBasedRollingPolicy">
+            <fileNamePattern>${LOG_DIR}/app-%d{yyyy-MM-dd}.%i.log</fileNamePattern>
+            <maxFileSize>10MB</maxFileSize>
+            <maxHistory>30</maxHistory>
+        </rollingPolicy>
+        <encoder class="net.logstash.logback.encoder.LogstashEncoder">
+            <customFields>{"app_name":"order-service","env":"production"}</customFields>
+        </encoder>
+    </appender>
+    <root level="INFO">
+        <appender-ref ref="CONSOLE"/>
+        <appender-ref ref="FILE"/>
+        <appender-ref ref="DISCORD"/>
+    </root>
+</configuration>

@@ -1,0 +1,10 @@
+{
+  "errorHeader": "e9fbf7a8-1f52-4e9f-a70a-297f0cd2ef94",
+  "errorPayload": "e9fbf7a8-1f52-4e9f-a70a-297f0cd2ef94",
+  "exceptionHeader": "086279f3-6c5f-4dbd-91da-39dfdd2d2f55",
+  "exceptionPayload": "086279f3-6c5f-4dbd-91da-39dfdd2d2f55",
+  "eventTimestamp": "2026-12-27T02:20:37.980672785+07:00",
+  "payloadTimestamp": "2026-12-26T19:20:37.980Z",
+  "localDeliveryLatencyMs": 69.5,
+  "escapingVerified": true
+}

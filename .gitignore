@@ -1,0 +1,12 @@
+target/
+logs/
+*.log
+!docs/evidence/*.log
+.env
+.env.*
+!.env.example
+*.key
+*.token
+secrets/
+__pycache__/
+*.py[cod]
